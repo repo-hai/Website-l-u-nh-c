@@ -1,0 +1,7 @@
+1</>duchieu</>123456</>abc@gmail</>0123</>VALID
+2</>nam</>123</>abc@gmail</>0123</>VALID
+3</>bach</>123</>abc@gmail</>0123</>VALID
+4</>diep</>12345</>abc@gmail</>0123</>VALID
+5</>cuong</>123</>abc@gmail</>0123</>VALID
+6</>aa</>123</>abc@gmail</>0123</>VALID
+7</>main</>123</>a@gaa</>0123</>VALID
